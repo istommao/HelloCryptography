@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" width="460" height="460" font-family="-apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1D1D20">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1D1D20"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<circle cx="230" cy="230" r="212" fill="#6C7BEA" fill-opacity=".10"/>
+<circle cx="230" cy="230" r="172" fill="#ffffff"/>
+<circle cx="230" cy="230" r="172" fill="#2AA996" fill-opacity=".12"/>
+<circle cx="230" cy="230" r="132" fill="#ffffff"/>
+<circle cx="230" cy="230" r="212" fill="none" stroke="#8a8f98" stroke-width="1.5"/>
+<circle cx="230" cy="230" r="172" fill="none" stroke="#8a8f98" stroke-width="1.5"/>
+<circle cx="230" cy="230" r="132" fill="none" stroke="#8a8f98" stroke-width="1.5"/>
+<line x1="214.1" y1="99.0" x2="204.4" y2="19.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="230.0" y="44.0" font-size="20" text-anchor="middle" fill="#E5534B" font-weight="700" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >A</text>
+<text x="230.0" y="84.0" font-size="20" text-anchor="middle" fill="#E5534B" font-weight="700" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >D</text>
+<line x1="245.9" y1="99.0" x2="255.6" y2="19.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="275.9" y="49.6" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >B</text>
+<text x="266.4" y="88.4" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >E</text>
+<line x1="276.8" y1="106.6" x2="305.2" y2="31.8" stroke="#8a8f98" stroke-width="1"/>
+<text x="319.2" y="66.0" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >C</text>
+<text x="300.6" y="101.4" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >F</text>
+<line x1="305.0" y1="121.4" x2="350.4" y2="55.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="357.3" y="92.3" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >D</text>
+<text x="330.8" y="122.2" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >G</text>
+<line x1="328.8" y1="142.5" x2="388.7" y2="89.4" stroke="#8a8f98" stroke-width="1"/>
+<text x="388.0" y="126.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >E</text>
+<text x="355.1" y="149.7" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >H</text>
+<line x1="346.9" y1="168.7" x2="417.7" y2="131.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="409.5" y="167.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >F</text>
+<text x="372.1" y="182.1" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >I</text>
+<line x1="358.2" y1="198.4" x2="435.8" y2="179.3" stroke="#8a8f98" stroke-width="1"/>
+<text x="420.6" y="212.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >G</text>
+<text x="380.9" y="217.7" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >J</text>
+<line x1="362.0" y1="230.0" x2="442.0" y2="230.0" stroke="#8a8f98" stroke-width="1"/>
+<text x="420.6" y="259.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >H</text>
+<text x="380.9" y="254.3" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >K</text>
+<line x1="358.2" y1="261.6" x2="435.8" y2="280.7" stroke="#8a8f98" stroke-width="1"/>
+<text x="409.5" y="304.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >I</text>
+<text x="372.1" y="289.9" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >L</text>
+<line x1="346.9" y1="291.3" x2="417.7" y2="328.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="388.0" y="345.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >J</text>
+<text x="355.1" y="322.3" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >M</text>
+<line x1="328.8" y1="317.5" x2="388.7" y2="370.6" stroke="#8a8f98" stroke-width="1"/>
+<text x="357.3" y="379.7" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >K</text>
+<text x="330.8" y="349.8" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >N</text>
+<line x1="305.0" y1="338.6" x2="350.4" y2="404.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="319.2" y="406.0" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >L</text>
+<text x="300.6" y="370.6" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >O</text>
+<line x1="276.8" y1="353.4" x2="305.2" y2="428.2" stroke="#8a8f98" stroke-width="1"/>
+<text x="275.9" y="422.4" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >M</text>
+<text x="266.4" y="383.6" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >P</text>
+<line x1="245.9" y1="361.0" x2="255.6" y2="440.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="230.0" y="428.0" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >N</text>
+<text x="230.0" y="388.0" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Q</text>
+<line x1="214.1" y1="361.0" x2="204.4" y2="440.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="184.1" y="422.4" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >O</text>
+<text x="193.6" y="383.6" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >R</text>
+<line x1="183.2" y1="353.4" x2="154.8" y2="428.2" stroke="#8a8f98" stroke-width="1"/>
+<text x="140.8" y="406.0" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >P</text>
+<text x="159.4" y="370.6" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >S</text>
+<line x1="155.0" y1="338.6" x2="109.6" y2="404.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="102.7" y="379.7" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Q</text>
+<text x="129.2" y="349.8" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >T</text>
+<line x1="131.2" y1="317.5" x2="71.3" y2="370.6" stroke="#8a8f98" stroke-width="1"/>
+<text x="72.0" y="345.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >R</text>
+<text x="104.9" y="322.3" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >U</text>
+<line x1="113.1" y1="291.3" x2="42.3" y2="328.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="50.5" y="304.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >S</text>
+<text x="87.9" y="289.9" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >V</text>
+<line x1="101.8" y1="261.6" x2="24.2" y2="280.7" stroke="#8a8f98" stroke-width="1"/>
+<text x="39.4" y="259.1" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >T</text>
+<text x="79.1" y="254.3" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >W</text>
+<line x1="98.0" y1="230.0" x2="18.0" y2="230.0" stroke="#8a8f98" stroke-width="1"/>
+<text x="39.4" y="212.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >U</text>
+<text x="79.1" y="217.7" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >X</text>
+<line x1="101.8" y1="198.4" x2="24.2" y2="179.3" stroke="#8a8f98" stroke-width="1"/>
+<text x="50.5" y="167.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >V</text>
+<text x="87.9" y="182.1" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Y</text>
+<line x1="113.1" y1="168.7" x2="42.3" y2="131.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="72.0" y="126.9" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >W</text>
+<text x="104.9" y="149.7" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Z</text>
+<line x1="131.2" y1="142.5" x2="71.3" y2="89.4" stroke="#8a8f98" stroke-width="1"/>
+<text x="102.7" y="92.3" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >X</text>
+<text x="129.2" y="122.2" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >A</text>
+<line x1="155.0" y1="121.4" x2="109.6" y2="55.5" stroke="#8a8f98" stroke-width="1"/>
+<text x="140.8" y="66.0" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Y</text>
+<text x="159.4" y="101.4" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >B</text>
+<line x1="183.2" y1="106.6" x2="154.8" y2="31.8" stroke="#8a8f98" stroke-width="1"/>
+<text x="184.1" y="49.6" font-size="17" text-anchor="middle" fill="#6C7BEA" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Z</text>
+<text x="193.6" y="88.4" font-size="17" text-anchor="middle" fill="#2AA996" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >C</text>
+<text x="230.0" y="184.0" font-size="15" text-anchor="middle" fill="#6C7BEA" font-weight="600" >外圈：明文</text>
+<text x="230.0" y="210.0" font-size="15" text-anchor="middle" fill="#2AA996" font-weight="600" >内圈：密文</text>
+<text x="230.0" y="252.0" font-size="26" text-anchor="middle" fill="#1D1D20" font-weight="700" >偏移 3</text>
+<text x="230.0" y="284.0" font-size="14" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >A → D　B → E　C → F</text>
+</svg>

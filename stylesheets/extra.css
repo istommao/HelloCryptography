@@ -1,0 +1,256 @@
+
+/* Color Settings */
+/* https://github.com/squidfunk/mkdocs-material/blob/6b5035f5580f97532d664e3d1babf5f320e88ee9/src/assets/stylesheets/main/_colors.scss */
+/* https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/#custom-colors */
+:root > * {
+    --md-primary-fg-color: #FFFFFF;
+    --md-primary-bg-color: #1D1D20;
+
+    --md-accent-fg-color: #999;
+
+    --md-typeset-color: #1D1D20;
+    --md-typeset-a-color: #2AA996;
+}
+
+[data-md-color-scheme="slate"] {
+    --md-primary-fg-color: #2E303E;
+    --md-primary-bg-color: #FEFEFE;
+
+    --md-accent-fg-color: #999;
+
+    --md-typeset-color: #FEFEFE;
+    --md-typeset-a-color: #21C8B8;
+}
+
+/* Center Markdown Tables (requires md_in_html extension) */
+.center-table {
+    text-align: center;
+}
+
+.md-typeset .center-table :is(td,th):not([align]) {
+    /* Reset alignment for table cells */
+    text-align: initial;
+}
+
+
+/* Markdown Header */
+/* https://github.com/squidfunk/mkdocs-material/blob/dcab57dd1cced4b77875c1aa1b53467c62709d31/src/assets/stylesheets/main/_typeset.scss */
+.md-typeset h1 {
+  font-weight: 400;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-weight: 400;
+}
+
+.md-typeset h3 {
+  font-weight: 500;
+}
+
+.md-typeset a {
+  text-decoration: underline;
+}
+
+/* Image align center */
+.center {
+  display: block;
+  margin: 0 auto;
+}
+
+.md-nav {
+    font-size: .8rem;
+    line-height: 1.4
+}
+
+/* font-family setting for Win10 */
+body {
+  --md-text-font-family: -apple-system,BlinkMacSystemFont,var(--md-text-font,_),Helvetica,Arial,sans-serif;
+  --md-code-font-family: var(--md-code-font,_),SFMono-Regular,Consolas,Menlo,-apple-system,BlinkMacSystemFont,var(--md-text-font,_),monospace;
+}
+
+/* ============================================================
+   Hello 密码学 · 图文组件
+   ============================================================ */
+:root {
+  --hc-ok: #2AA996;
+  --hc-warn: #E8A33D;
+  --hc-bad: #E5534B;
+  --hc-new: #6C7BEA;
+  --hc-soft: rgba(127, 127, 127, .12);
+  --hc-line: rgba(127, 127, 127, .32);
+}
+
+/* 状态标签：<span class="hc-tag ok">推荐</span> */
+.md-typeset .hc-tag {
+  display: inline-block;
+  padding: 0 .5em;
+  border-radius: 1em;
+  font-size: .72em;
+  font-weight: 600;
+  line-height: 1.7;
+  white-space: nowrap;
+  vertical-align: middle;
+  color: #fff;
+  background: var(--hc-new);
+}
+.md-typeset .hc-tag.ok   { background: var(--hc-ok); }
+.md-typeset .hc-tag.warn { background: var(--hc-warn); }
+.md-typeset .hc-tag.bad  { background: var(--hc-bad); }
+.md-typeset .hc-tag.new  { background: var(--hc-new); }
+
+/* 插图：![说明](../assets/figures/x.svg){ .hc-fig } */
+.md-typeset img.hc-fig {
+  display: block;
+  margin: 1.2em auto;
+  max-width: min(100%, 720px);
+  height: auto;
+}
+.md-typeset img.hc-fig.small { max-width: min(100%, 460px); }
+[data-md-color-scheme="slate"] .md-typeset img.hc-fig {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* 图注：紧跟在图后面的 <p class="hc-cap"> */
+.md-typeset .hc-cap {
+  margin-top: -.4em;
+  text-align: center;
+  font-size: .72rem;
+  opacity: .7;
+}
+
+/* 时间线：<ul class="hc-timeline"><li><b>年份</b> 事件</li></ul> */
+.md-typeset ul.hc-timeline {
+  list-style: none;
+  margin: 1.2em 0 1.2em .4em;
+  padding: 0;
+  border-left: 2px solid var(--hc-line);
+}
+.md-typeset ul.hc-timeline > li {
+  position: relative;
+  margin: 0 0 .9em 0;
+  padding-left: 1.3em;
+}
+.md-typeset ul.hc-timeline > li::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: .45em;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--hc-ok);
+  box-shadow: 0 0 0 3px var(--md-default-bg-color);
+}
+.md-typeset ul.hc-timeline > li.bad::before { background: var(--hc-bad); }
+.md-typeset ul.hc-timeline > li.new::before { background: var(--hc-new); }
+.md-typeset ul.hc-timeline > li > b:first-child {
+  display: inline-block;
+  min-width: 4.6em;
+  margin-right: .4em;
+  font-family: var(--md-code-font-family);
+  color: var(--md-typeset-a-color);
+}
+
+/* 字节/分组方块：<div class="hc-blocks"><span>P1</span><span class="k">K</span>...</div> */
+.md-typeset .hc-blocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  margin: 1em 0;
+  font-family: var(--md-code-font-family);
+  font-size: .72rem;
+}
+.md-typeset .hc-blocks > span {
+  min-width: 2.6em;
+  padding: .35em .6em;
+  border-radius: 4px;
+  text-align: center;
+  background: var(--hc-soft);
+  border: 1px solid var(--hc-line);
+}
+.md-typeset .hc-blocks > span.p { background: rgba(108, 123, 234, .18); border-color: var(--hc-new); }
+.md-typeset .hc-blocks > span.k { background: rgba(232, 163, 61, .2);  border-color: var(--hc-warn); }
+.md-typeset .hc-blocks > span.c { background: rgba(42, 169, 150, .18); border-color: var(--hc-ok); }
+.md-typeset .hc-blocks > span.x { background: rgba(229, 83, 75, .18);  border-color: var(--hc-bad); }
+.md-typeset .hc-blocks > span.op {
+  min-width: 0;
+  padding: 0 .3em;
+  border: 0;
+  background: none;
+  font-size: 1.1em;
+  opacity: .7;
+}
+
+/* 步骤条：<ol class="hc-steps"><li>…</li></ol> */
+.md-typeset ol.hc-steps {
+  list-style: none;
+  counter-reset: hc;
+  margin-left: 0;
+  padding: 0;
+}
+.md-typeset ol.hc-steps > li {
+  counter-increment: hc;
+  position: relative;
+  margin: 0 0 .7em 0;
+  padding: .55em .8em .55em 3em;
+  border-radius: 8px;
+  background: var(--hc-soft);
+}
+.md-typeset ol.hc-steps > li::before {
+  content: counter(hc);
+  position: absolute;
+  left: .8em;
+  top: .55em;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 1.6em;
+  font-weight: 700;
+  font-size: .8em;
+  color: #fff;
+  background: var(--hc-ok);
+}
+
+/* 大数字指标：<div class="hc-stats"><div><b>256</b><span>位输出</span></div>…</div> */
+.md-typeset .hc-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: .6em;
+  margin: 1em 0;
+}
+.md-typeset .hc-stats > div {
+  padding: .7em .5em;
+  border-radius: 8px;
+  text-align: center;
+  background: var(--hc-soft);
+}
+.md-typeset .hc-stats > div > b {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--md-typeset-a-color);
+  font-family: var(--md-code-font-family);
+}
+.md-typeset .hc-stats > div > span { font-size: .7rem; opacity: .8; }
+
+/* 表格、卡片与 mermaid 的小修饰 */
+.md-typeset table:not([class]) { font-size: .72rem; }
+.md-typeset .grid.cards > ul > li { border-radius: 8px; }
+.md-typeset .grid.cards a { text-decoration: none; }
+.md-typeset .mermaid { text-align: center; }
+.md-typeset .admonition, .md-typeset details { border-radius: 8px; }
+
+/* 首页 */
+.md-typeset .hc-hero { padding: 1.2em 0 .4em; }
+.md-typeset .hc-hero h1 { margin-bottom: .4em; font-weight: 500; }
+.md-typeset .hc-hero .hc-hero-sub { opacity: .7; font-size: .8rem; }
+.md-typeset .hc-hero .md-button { margin: .3em .2em; text-decoration: none; }
+.md-typeset .md-button--primary {
+  color: #fff;
+  background-color: var(--md-typeset-a-color);
+  border-color: var(--md-typeset-a-color);
+}

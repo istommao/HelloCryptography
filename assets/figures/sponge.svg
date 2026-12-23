@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="-apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1D1D20">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1D1D20"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect x="84" y="34" width="400" height="262" rx="10" fill="#6C7BEA" fill-opacity=".07"/>
+<rect x="496" y="34" width="206" height="262" rx="10" fill="#2AA996" fill-opacity=".09"/>
+<text x="290.0" y="58.0" font-size="15" text-anchor="middle" fill="#6C7BEA" font-weight="700" >吸收 Absorb</text>
+<text x="599.0" y="58.0" font-size="15" text-anchor="middle" fill="#2AA996" font-weight="700" >挤出 Squeeze</text>
+<line x1="60.0" y1="150.0" x2="690.0" y2="150.0" stroke="#1D1D20" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="60.0" y1="220.0" x2="690.0" y2="220.0" stroke="#1D1D20" stroke-width="2" marker-end="url(#ar)"/>
+<text x="52.0" y="155.0" font-size="15" text-anchor="end" fill="#1D1D20" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >0</text>
+<text x="52.0" y="225.0" font-size="15" text-anchor="end" fill="#1D1D20" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >0</text>
+<text x="14.0" y="134.0" font-size="12" text-anchor="start" fill="#8a8f98" font-weight="400" >r 速率</text>
+<text x="14.0" y="246.0" font-size="12" text-anchor="start" fill="#8a8f98" font-weight="400" >c 容量</text>
+<rect x="150" y="124" width="54" height="122" rx="8" fill="#ffffff" stroke="#1D1D20" stroke-width="2"/>
+<text x="177.0" y="192.0" font-size="22" text-anchor="middle" fill="#1D1D20" font-weight="700" font-family="Georgia, serif" font-style="italic">f</text>
+<rect x="290" y="124" width="54" height="122" rx="8" fill="#ffffff" stroke="#1D1D20" stroke-width="2"/>
+<text x="317.0" y="192.0" font-size="22" text-anchor="middle" fill="#1D1D20" font-weight="700" font-family="Georgia, serif" font-style="italic">f</text>
+<rect x="430" y="124" width="54" height="122" rx="8" fill="#ffffff" stroke="#1D1D20" stroke-width="2"/>
+<text x="457.0" y="192.0" font-size="22" text-anchor="middle" fill="#1D1D20" font-weight="700" font-family="Georgia, serif" font-style="italic">f</text>
+<rect x="580" y="124" width="54" height="122" rx="8" fill="#ffffff" stroke="#1D1D20" stroke-width="2"/>
+<text x="607.0" y="192.0" font-size="22" text-anchor="middle" fill="#1D1D20" font-weight="700" font-family="Georgia, serif" font-style="italic">f</text>
+<line x1="118.0" y1="92.0" x2="118.0" y2="137.0" stroke="#6C7BEA" stroke-width="2"/>
+<path d="M113 130L118 138L123 130z" fill="#6C7BEA"/>
+<circle cx="118" cy="150" r="11" fill="#ffffff" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="111.0" y1="150.0" x2="125.0" y2="150.0" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="118.0" y1="143.0" x2="118.0" y2="157.0" stroke="#6C7BEA" stroke-width="2"/>
+<rect x="94" y="64" width="48" height="28" rx="6" fill="#6C7BEA" fill-opacity=".18" stroke="#6C7BEA"/>
+<text x="118.0" y="83.0" font-size="14" text-anchor="middle" fill="#1D1D20" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >M1</text>
+<line x1="258.0" y1="92.0" x2="258.0" y2="137.0" stroke="#6C7BEA" stroke-width="2"/>
+<path d="M253 130L258 138L263 130z" fill="#6C7BEA"/>
+<circle cx="258" cy="150" r="11" fill="#ffffff" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="251.0" y1="150.0" x2="265.0" y2="150.0" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="258.0" y1="143.0" x2="258.0" y2="157.0" stroke="#6C7BEA" stroke-width="2"/>
+<rect x="234" y="64" width="48" height="28" rx="6" fill="#6C7BEA" fill-opacity=".18" stroke="#6C7BEA"/>
+<text x="258.0" y="83.0" font-size="14" text-anchor="middle" fill="#1D1D20" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >M2</text>
+<line x1="398.0" y1="92.0" x2="398.0" y2="137.0" stroke="#6C7BEA" stroke-width="2"/>
+<path d="M393 130L398 138L403 130z" fill="#6C7BEA"/>
+<circle cx="398" cy="150" r="11" fill="#ffffff" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="391.0" y1="150.0" x2="405.0" y2="150.0" stroke="#6C7BEA" stroke-width="2"/>
+<line x1="398.0" y1="143.0" x2="398.0" y2="157.0" stroke="#6C7BEA" stroke-width="2"/>
+<rect x="374" y="64" width="48" height="28" rx="6" fill="#6C7BEA" fill-opacity=".18" stroke="#6C7BEA"/>
+<text x="398.0" y="83.0" font-size="14" text-anchor="middle" fill="#1D1D20" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >M3</text>
+<circle cx="526" cy="150" r="3.5" fill="#2AA996"/>
+<line x1="526.0" y1="150.0" x2="526.0" y2="100.0" stroke="#2AA996" stroke-width="2"/>
+<path d="M521 102L526 92L531 102z" fill="#2AA996"/>
+<rect x="502" y="64" width="48" height="28" rx="6" fill="#2AA996" fill-opacity=".18" stroke="#2AA996"/>
+<text x="526.0" y="83.0" font-size="14" text-anchor="middle" fill="#1D1D20" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Z1</text>
+<circle cx="662" cy="150" r="3.5" fill="#2AA996"/>
+<line x1="662.0" y1="150.0" x2="662.0" y2="100.0" stroke="#2AA996" stroke-width="2"/>
+<path d="M657 102L662 92L667 102z" fill="#2AA996"/>
+<rect x="638" y="64" width="48" height="28" rx="6" fill="#2AA996" fill-opacity=".18" stroke="#2AA996"/>
+<text x="662.0" y="83.0" font-size="14" text-anchor="middle" fill="#1D1D20" font-weight="600" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >Z2</text>
+<text x="290.0" y="284.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" >消息块逐个异或进 r，再搅拌</text>
+<text x="599.0" y="284.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" >从 r 读出，想要多长都行</text>
+</svg>

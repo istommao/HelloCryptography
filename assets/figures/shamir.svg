@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" width="460" height="380" font-family="-apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1D1D20">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1D1D20"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<line x1="60.0" y1="330.0" x2="440.8" y2="330.0" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#ag)"/>
+<line x1="60.0" y1="330.0" x2="60.0" y2="27.4" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#ag)"/>
+<line x1="128.0" y1="330.0" x2="128.0" y2="335.0" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="128.0" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >1</text>
+<line x1="196.0" y1="330.0" x2="196.0" y2="335.0" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="196.0" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >2</text>
+<line x1="264.0" y1="330.0" x2="264.0" y2="335.0" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="264.0" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >3</text>
+<line x1="332.0" y1="330.0" x2="332.0" y2="335.0" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="332.0" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >4</text>
+<line x1="400.0" y1="330.0" x2="400.0" y2="335.0" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="400.0" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="'Fira Code', 'SF Mono', Menlo, Consolas, monospace" >5</text>
+<text x="440.8" y="352.0" font-size="13" text-anchor="middle" fill="#8a8f98" font-weight="400" font-family="Georgia, serif" font-style="italic">x</text>
+<text x="54.0" y="29.4" font-size="13" text-anchor="end" fill="#8a8f98" font-weight="400" font-family="Georgia, serif" font-style="italic">y</text>
+<polyline points="60.0,126.0 63.4,131.4 66.8,136.6 70.2,141.8 73.6,146.8 77.0,151.7 80.4,156.5 83.8,161.2 87.2,165.7 90.6,170.1 94.0,174.4 97.4,178.6 100.8,182.7 104.2,186.7 107.6,190.5 111.0,194.2 114.4,197.8 117.8,201.3 121.2,204.6 124.6,207.9 128.0,211.0 131.4,214.0 134.8,216.9 138.2,219.6 141.6,222.3 145.0,224.8 148.4,227.2 151.8,229.5 155.2,231.7 158.6,233.7 162.0,235.7 165.4,237.5 168.8,239.2 172.2,240.7 175.6,242.2 179.0,243.5 182.4,244.7 185.8,245.8 189.2,246.8 192.6,247.7 196.0,248.4 199.4,249.0 202.8,249.5 206.2,249.9 209.6,250.2 213.0,250.3 216.4,250.3 219.8,250.2 223.2,250.0 226.6,249.7 230.0,249.2 233.4,248.7 236.8,248.0 240.2,247.2 243.6,246.3 247.0,245.2 250.4,244.0 253.8,242.8 257.2,241.4 260.6,239.8 264.0,238.2 267.4,236.4 270.8,234.6 274.2,232.6 277.6,230.4 281.0,228.2 284.4,225.9 287.8,223.4 291.2,220.8 294.6,218.1 298.0,215.3 301.4,212.3 304.8,209.2 308.2,206.0 311.6,202.7 315.0,199.3 318.4,195.8 321.8,192.1 325.2,188.3 328.6,184.4 332.0,180.4 335.4,176.3 338.8,172.0 342.2,167.6 345.6,163.1 349.0,158.5 352.4,153.8 355.8,148.9 359.2,144.0 362.6,138.9 366.0,133.7 369.4,128.3 372.8,122.9 376.2,117.3 379.6,111.6 383.0,105.8 386.4,99.9 389.8,93.8 393.2,87.7 396.6,81.4 400.0,75.0 403.4,68.5 406.8,61.8 410.2,55.1 413.6,48.2 417.0,41.2" fill="none" stroke="#6C7BEA" stroke-width="2.6"/>
+<circle cx="128" cy="211.0" r="7" fill="#2AA996" stroke="#2AA996" stroke-width="2.2"/>
+<text x="128.0" y="237.0" font-size="12" text-anchor="middle" fill="#2AA996" font-weight="600" >份额 1</text>
+<circle cx="196" cy="248.4" r="7" fill="#ffffff" stroke="#8a8f98" stroke-width="2.2"/>
+<text x="196.0" y="274.4" font-size="12" text-anchor="middle" fill="#8a8f98" font-weight="400" >份额 2</text>
+<circle cx="264" cy="238.2" r="7" fill="#2AA996" stroke="#2AA996" stroke-width="2.2"/>
+<text x="264.0" y="264.2" font-size="12" text-anchor="middle" fill="#2AA996" font-weight="600" >份额 3</text>
+<circle cx="332" cy="180.4" r="7" fill="#2AA996" stroke="#2AA996" stroke-width="2.2"/>
+<text x="332.0" y="206.4" font-size="12" text-anchor="middle" fill="#2AA996" font-weight="600" >份额 4</text>
+<circle cx="400" cy="75.0" r="7" fill="#ffffff" stroke="#8a8f98" stroke-width="2.2"/>
+<text x="400.0" y="101.0" font-size="12" text-anchor="middle" fill="#8a8f98" font-weight="400" >份额 5</text>
+<rect x="52" y="118" width="16" height="16" rx="3" fill="#E8A33D" stroke="#1D1D20" stroke-opacity=".3"/>
+<text x="76.0" y="116.0" font-size="14" text-anchor="start" fill="#E8A33D" font-weight="700" >秘密 S = f(0)</text>
+<text x="446.0" y="280.0" font-size="15" text-anchor="end" fill="#1D1D20" font-weight="700" >(3, 5) 门限</text>
+<text x="446.0" y="301.0" font-size="12.5" text-anchor="end" fill="#8a8f98" font-weight="400" >任意 3 个份额确定这条抛物线</text>
+<text x="446.0" y="320.0" font-size="12.5" text-anchor="end" fill="#8a8f98" font-weight="400" >只有 2 个？有无数条曲线可选</text>
+</svg>
